@@ -17,7 +17,7 @@ module.exports = defineConfig({
   use: {
     baseURL: 'https://www.saucedemo.com',
     browserName: 'chromium',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     trace: 'on-first-retry'
