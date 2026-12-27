@@ -98,5 +98,14 @@ test.describe('SauceDemo Login Tests', () => {
         );
 
     });
+    test('TC07 - Verify login with both fields empty', async () => {
+
+        await loginPage.login('', '');
+
+        await expect(loginPage.errorMessage).toContainText(
+            'Username is required'
+        );
+
+    });
 
 });
